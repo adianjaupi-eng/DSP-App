@@ -1,9 +1,9 @@
 [versions]
 # Core
 
-kotlin      = "2.1.20"            # ← verify this exists, or use 2.0.21
-agp         = "8.13.2"             # ← safer unless you need AGP 9.x
-ksp         = "2.1.20-1.0.32"    # ← prefix MUST match kotlin exactly
+kotlin      = "2.2.10"            # ← verify this exists, or use 2.0.21
+agp         = "9.1.0"             # ← safer unless you need AGP 9.x
+ksp         = "2.3.2"    # ← prefix MUST match kotlin exactly
 compose-bom = "2024.12.01"       # ← bump to match your AGP
 compose-compiler = "1.5.14"
 
